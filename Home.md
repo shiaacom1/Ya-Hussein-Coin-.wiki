@@ -19,5 +19,5 @@ Trust Wallet**
 ## **Team**
 ### **Shiaa Community**
 ## **Lisence**
-### **www.shiaa.online & Telegram: @Shiaacom**
+### **www.shiaa.online & Telegram:https://t.me/shiaacom**
 
